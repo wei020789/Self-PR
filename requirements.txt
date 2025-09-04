@@ -1,0 +1,7 @@
+python-dotenv
+human-eval
+groq==0.13.1
+openai==1.59.3
+sentence-transformers==3.3.1
+transformers==4.47.1
+torch==2.5.1
