@@ -155,3 +155,43 @@ python main.py \
 ```
 
 Results appear under `MBPP/results/`.
+
+
+## 🧪 Code Quality Evaluation
+
+We provide an automated code quality analysis pipeline to evaluate the generated code from Self-PR.
+
+This module analyzes the **self-PR generated code** using:
+
+* **Radon** – Code complexity metrics
+* **Bandit** – Security vulnerability scanning
+* **Pylint** – Static code analysis and style checking
+
+### 🔧 How to Run
+
+```bash
+python scripts/run_quality.py
+```
+
+### 📁 Output Structure
+
+After execution:
+
+* CSV reports will be generated under:
+
+  ```
+  quality_analysis/
+  ├── bandit/
+  ├── pylint/
+  └── radon/
+  ```
+
+* Each tool produces its own CSV file for detailed metric inspection.
+
+* A comparison summary will also be printed directly to the console.
+
+### 📊 Visualization (Example Output)
+
+![alt text](figures/quality_analysis.png)
+
+---
